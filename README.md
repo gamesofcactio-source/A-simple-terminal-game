@@ -3,7 +3,7 @@ A simple game made using `<ncurses.h>' library.
 
 Feel free to clone the repository on you system -
 ```
-git clone https://github.com/gamesofcactio-source/A-simple-terminal-game.git`
+git clone https://github.com/gamesofcactio-source/A-simple-terminal-game.git
 ```
 
 Generate and build
